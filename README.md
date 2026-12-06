@@ -1,3 +1,7 @@
+![Downloads](https://shields.io)
+![Release](https://shields.io)
+![Platform](https://shields.io)
+
 # ChromeSite (`.chrs`)
 
 **ChromeSite** — это удобный формат файлов **`.chrs`** (*Chrome Site*) и графический установщик для Windows, который позволяет открывать нужные сайты или поисковые запросы в **Google Chrome** одним двойным кликом по текстовому файлу.
