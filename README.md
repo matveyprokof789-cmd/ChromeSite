@@ -1,3 +1,4 @@
+<img width="1111" height="769" alt="{CC41FE15-67CE-4B40-A705-9B594700D8E6}" src="https://github.com/user-attachments/assets/db4f5f86-3dcd-442c-ae8d-14924231e457" />
 
 # ChromeSite (`.chrs`)
 
