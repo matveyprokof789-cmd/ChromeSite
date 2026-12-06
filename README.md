@@ -1,6 +1,3 @@
-![Downloads](https://shields.io)
-![Release](https://shields.io)
-![Platform](https://shields.io)
 
 # ChromeSite (`.chrs`)
 
